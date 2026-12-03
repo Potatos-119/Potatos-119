@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1200 320" role="img" aria-label="Nasser Alnooh: Bahrain Polytechnic and Reboot01 student, JavaScript path">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1fd1a0"/>
+      <stop offset="1" stop-color="#7c5cff"/>
+    </linearGradient>
+    <style>
+      .t { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .m { font-family: 'Cascadia Code', Consolas, 'Courier New', monospace; }
+      .node { fill: #2b3340; }
+      .done { fill: #1fd1a0; }
+      .line { stroke: #2b3340; stroke-width: 1.2; fill: none; }
+      .doneline { stroke: #1fd1a0; stroke-width: 1.4; fill: none; opacity: .7; }
+      .chip { fill: #1b222c; stroke: #2f3846; }
+      .chipt { fill: #c9d1d9; font-size: 15px; letter-spacing: 1px; }
+      @keyframes pulse { 0%,100% { opacity: .35 } 50% { opacity: 1 } }
+      .p1 { animation: pulse 3s ease-in-out infinite; }
+      .p2 { animation: pulse 3s ease-in-out 1s infinite; }
+      .p3 { animation: pulse 3s ease-in-out 2s infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="14" fill="url(#bg)"/>
+
+  <!-- Curriculum-style constellation on the right -->
+  <g transform="translate(900 190) scale(0.75)">
+    <path class="line" d="M-230 70 A250 250 0 0 1 230 70"/>
+    <path class="line" d="M-160 95 A180 180 0 0 1 160 95"/>
+    <path class="doneline" d="M-160 95 A180 180 0 0 1 -60 -78"/>
+    <path class="line" d="M-90 120 A110 110 0 0 1 90 120"/>
+    <circle class="node" cx="-230" cy="70" r="5"/>
+    <circle class="node" cx="-150" cy="-110" r="5"/>
+    <circle class="node" cx="0" cy="-180" r="5"/>
+    <circle class="node" cx="150" cy="-110" r="5"/>
+    <circle class="node" cx="230" cy="70" r="5"/>
+    <circle class="done" cx="-160" cy="95" r="6"/>
+    <circle class="done p1" cx="-128" cy="-10" r="6"/>
+    <circle class="done p2" cx="-60" cy="-78" r="6"/>
+    <circle class="node" cx="60" cy="-78" r="5"/>
+    <circle class="node" cx="128" cy="-10" r="5"/>
+    <circle class="node" cx="160" cy="95" r="5"/>
+    <circle class="done p3" cx="-90" cy="120" r="5"/>
+    <circle class="node" cx="0" cy="10" r="5"/>
+    <circle class="node" cx="90" cy="120" r="5"/>
+    <text class="m" x="-118" y="-16" fill="#1fd1a0" font-size="13">GO</text>
+    <text class="m" x="-48" y="-86" fill="#1fd1a0" font-size="13">GIT</text>
+    <text class="m" x="72" y="-86" fill="#f7df1e" font-size="13">JAVASCRIPT</text>
+    <text class="m" x="-225" y="125" fill="#1fd1a0" font-size="15">HTML · CSS</text>
+    <text class="m" x="-80" y="150" fill="#1fd1a0" font-size="24" font-style="italic" letter-spacing="2">learning path</text>
+  </g>
+
+  <!-- Text on the left -->
+  <text class="m" x="56" y="70" fill="#1fd1a0" font-size="16" letter-spacing="3">&gt; HELLO_WORLD</text>
+  <text class="t" x="54" y="130" fill="#f0f6fc" font-size="54" font-weight="700">Nasser Alnooh</text>
+  <rect x="56" y="148" width="250" height="4" rx="2" fill="url(#accent)"/>
+  <text class="t" x="56" y="190" fill="#8b949e" font-size="20">Student developer from Bahrain</text>
+
+  <g class="m">
+    <rect class="chip" x="56" y="222" width="232" height="38" rx="8"/>
+    <text class="chipt" x="72" y="247">BAHRAIN POLYTECHNIC</text>
+    <rect class="chip" x="300" y="222" width="132" height="38" rx="8"/>
+    <circle cx="320" cy="241" r="5" fill="#1fd1a0"/>
+    <text class="chipt" x="334" y="247">REBOOT01</text>
+    <rect class="chip" x="444" y="222" width="186" height="38" rx="8"/>
+    <text class="chipt" x="460" y="247" fill="#f7df1e">JAVASCRIPT PATH</text>
+  </g>
+</svg>
