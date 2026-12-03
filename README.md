@@ -22,6 +22,7 @@ I'm a second-year degree student at **Bahrain Polytechnic** 🇧🇭. I'm also a
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Bash Script](https://img.shields.io/badge/Bash%20Script-121011?style=for-the-badge&logo=gnubash&logoColor=white)
 
 <h3>Web</h3>
 
