@@ -49,6 +49,4 @@ I'm a second-year degree student at **Bahrain Polytechnic** 🇧🇭. I'm also a
 <h2>Stats</h2>
 
 <p>
-  <img src="https://streak-stats.demolab.com/?user=Potatos-119&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Potatos-119&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
-</p>
+  <img src="https://streak-stats.demolab.com/?user=Potatos-119&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165" /></p>
