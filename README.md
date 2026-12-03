@@ -53,7 +53,7 @@ I'm a second-year degree student at **Bahrain Polytechnic** 🇧🇭. I'm also a
 
 <p>
   <img src="https://streak-stats.demolab.com/?user=Potatos-119&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Potatos-119&theme=tokyonight" alt="Most used languages" height="165" />
+  <img src="assets/languages.svg" alt="Most used languages" height="165" />
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=Potatos-119&label=Profile%20views&color=blueviolet&style=flat" alt="Profile views" />
